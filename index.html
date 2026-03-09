@@ -1,0 +1,422 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <link rel="stylesheet" href="input.css"> -->
+    <link rel="stylesheet" href="./output.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="input.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body class="">
+  <!--Header Section-->
+  <div class="header relative bg-[url(./assits/imgs/cars/CAR.png)] bg-fixed bg-center">
+    <div class="bg-black/50 h-screen inset-0">
+      <div class="m-auto container">
+        <!--Navigation Bar-->
+        <nav class="py-2.5 bg-transparent mx-auto">
+          <div class="text-yellow-500/90 relative container p-4 md:px-0 mx-auto flex items-center justify-between">
+            <div class="menu block md:hidden">
+              <i class="fa-solid fa-bars fa-xl" style="color: #FFD43B;"></i>
+            </div>
+            <div class="logo w-30">
+              <a href="http://127.0.0.1:5500/index.html"><img src="./assits/imgs/cars/logo.png" width="100"></a>
+            </div>
+            <div class="nav hidden md:block">
+              <ul class="flex gap-2.5">
+                <li>
+                  <a href="http://127.0.0.1:5500/index.html" class="text-[14px] p-2 rounded-[20px] hover:bg-white transition-all font-bold">Home</a>
+                </li>
+                <li>
+                  <a href="#" class="text-[14px] p-2 rounded-[20px] hover:bg-white transition-all font-bold">About</a>
+                </li>
+                <li>
+                  <a href="#" class="text-[14px] p-2 rounded-[20px] hover:bg-white transition-all font-bold">Services</a>
+                </li>
+                <li>
+                  <a href="#" class="text-[14px] p-2 rounded-[20px] hover:bg-white transition-all font-bold">Cars</a>
+                </li>
+                <li>
+                  <a href="#" class="text-[14px] p-2 rounded-[20px] hover:bg-white transition-all font-bold">Blog</a>
+                </li>
+                <li>
+                  <a href="#" class="text-[14px] p-2 rounded-[20px] hover:bg-white transition-all font-bold">Contact</a>
+                </li>
+              </ul>
+            </div>
+            <div class="icons">
+              <ul class="flex gap-2.5 items-center">
+                <li>
+                  <a href="#" class=" p-2 rounded-[20px] border-2 border-amber-300 hover:bg-white transition-all"><i class="fa-solid fa-phone fa-xl" style="color: #FFD43B;"></i></a>
+                </li>
+                <li>
+                  <p class="text-[12px] font-bold">Need help?<br>0597304276</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+        <!--Main Content-->
+        <section class="landpage h-[800px] relative place-items-center p-4  grid grid-cols-1 md:grid-cols-2 ">
+          <div class="flex border-l-[5px] border-white flex-col w-fit h-fit bg-yellow-500/90 rounded-2xl">
+            <p  class="p-3 text-lg font-bold">Welcome to the world of cars <i class=" px-2 fa-solid fa-car fa-lg" style="color: rgb(11, 11, 11);"></i> </p>
+            <p class="px-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fuga totam excepturi dicta, cupiditate quae laboriosam voluptatum ratione quo nulla a?</p>
+          </div>
+          <div class="SectionTransiotion relative m-auto grid">
+            <h2 class="text-yellow-500/90 font-bold text-center text-2xl">Car component</h2>
+            <!-- Open the modal using ID.showModal() method -->
+            <button class="btn text-black-600 my-3 rounded-2xl ring-4 transition-all focus-within:ring-emerald-400 bg-yellow-500/90 hover:bg-emerald-300" onclick="my_modal_1.showModal()">Speed</button>
+            <dialog id="my_modal_1" class="modal rounded-2xl bg-yellow-500/90">
+              <div class="modal-box p-5">
+                <h3 class="text-lg font-bold">Speed <i class="fa-solid fa-gauge-high fa-lg" style="color: rgb(11, 11, 11);"></i></h3>
+                <p class="py-4">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consectetur, officia! Sed nihil ad saepe<br> iure voluptatibus veniam quia?</p>
+                <div class="modal-action">
+                  <form method="dialog">
+                    <!-- if there is a button in form, it will close the modal -->
+                    <button class="btn ring-2 p-1 rounded-2xl transition-all hover:bg-cyan-500">Close</button>
+                  </form>
+                </div>
+              </div>
+            </dialog>
+            <button class="btn text-black-600 my-3 rounded-2xl ring-4 transition-all focus-within:ring-emerald-400 bg-yellow-500/90 hover:bg-emerald-300" onclick="my_modal_2.showModal()">Maintenace</button>
+            <dialog id="my_modal_2" class="modal rounded-2xl bg-yellow-500/90">
+              <div class="modal-box p-5">
+                <h3 class="text-lg font-bold">Maintenace <i class="fa-solid fa-screwdriver-wrench fa-lg" style="color: rgb(11, 11, 11);"></i></h3>
+                <p class="py-4">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consectetur, officia! Sed nihil ad saepe<br> iure voluptatibus veniam quia?</p>
+                <div class="modal-action">
+                  <form method="dialog">
+                    <!-- if there is a button in form, it will close the modal -->
+                    <button class="btn ring-2 p-1 rounded-2xl transition-all hover:bg-cyan-500">Close</button>
+                  </form>
+                </div>
+              </div>
+            </dialog>
+            <button class="btn text-black-600 my-3 rounded-2xl ring-4 transition-all focus-within:ring-emerald-400 bg-yellow-500/90 hover:bg-emerald-300" onclick="my_modal_3.showModal()">color</button>
+            <dialog id="my_modal_3" class="modal rounded-2xl bg-yellow-500/90">
+              <div class="modal-box p-5">
+                <h3 class="text-lg font-bold">color <i class="fa-solid fa-paint-roller fa-lg" style="color: rgb(11, 11, 11);"></i></h3>
+                <p class="py-4">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consectetur, officia! Sed nihil ad saepe<br> iure voluptatibus veniam quia?</p>
+                <div class="modal-action">
+                  <form method="dialog">
+                    <!-- if there is a button in form, it will close the modal -->
+                    <button class="btn ring-2 p-1 rounded-2xl transition-all hover:bg-cyan-500">Close</button>
+                  </form>
+                </div>
+              </div>
+            </dialog>
+            <button class="btn text-black-600 my-3 rounded-2xl ring-4 transition-all focus-within:ring-emerald-400 bg-yellow-500/90 hover:bg-emerald-300" onclick="my_modal_4.showModal()">Mower</button>
+            <dialog id="my_modal_4" class="modal rounded-2xl bg-amber-500">
+              <div class="modal-box p-5">
+                <h3 class="text-lg font-bold">Mower <i class="fa-regular fa-window-maximize fa-lg" style="color: rgb(11, 11, 11);"></i></h3>
+                <p class="py-4">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consectetur, officia! Sed nihil ad saepe<br> iure voluptatibus veniam quia?</p>
+                <div class="modal-action">
+                  <form method="dialog">
+                    <!-- if there is a button in form, it will close the modal -->
+                    <button class="btn ring-2 p-1 rounded-2xl transition-all hover:bg-cyan-500">Close</button>
+                  </form>
+                </div>
+              </div>
+            </dialog>
+            <button class="btn text-black-600 my-3 rounded-2xl ring-4 transition-all  focus-within:ring-emerald-400 bg-yellow-500/90  hover:bg-emerald-300" onclick="my_modal_5.showModal()">Urgent-car</button>
+            <dialog id="my_modal_5" class="modal rounded-2xl bg-yellow-500/90">
+              <div class="modal-box p-5">
+                <h3 class="text-lg font-bold">Urgent-car <i class="fa-solid fa-car-tunnel fa-lg" style="color: rgb(11, 11, 11);"></i></h3>
+                <p class="py-4">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consectetur, officia! Sed nihil ad saepe<br> iure voluptatibus veniam quia?</p>
+                <div class="modal-action">
+                  <form method="dialog">
+                    <!-- if there is a button in form, it will close the modal -->
+                    <button class="btn ring-2 p-1 rounded-2xl transition-all hover:bg-cyan-500">Close</button>
+                  </form>
+                </div>
+              </div>
+            </dialog>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!--Main Section-->
+  <main>
+    <!-- Cards -->
+    <section>
+      <div class="container mx-auto">
+        <div class="bg-yellow-500/90  grid grid-cols-1 place-items-center h-fit w-fit mx-auto my-9 rounded-2xl ">
+                    <span class="p-2 rounded-2xl ring-8">Buy</span>
+        </div>
+
+        <div class="grid  grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 place-items-center">
+          <div class="card lg:card-side bg-base-100 shadow-sm rounded-2xl bg-gray-400 m-2">
+            <figure>
+              <img class="rounded-2xl w-full"
+                src="./assits/imgs/cars/CAR.png"
+                alt="Album" />
+            </figure>
+            <div class="card-body">
+              <h2 class="card-title mx-2 ">Lorem ipsum dolor sit amet.</h2>
+              <p class="mx-2">Click the button to listen on Spotiwhy app.</p>
+              <div class="card-actions justify-end">
+                <div class="flex justify-between ">
+                  <button class="btn btn-primary bg-yellow-500/90 p-1 my-3 rounded h-fit hover:bg-green-500 transition-all mx-1.5">Buy</button>
+                  <button class="btn text-black-600 my-3 rounded-2xl p-1 bg-yellow-500/90 mx-1.5 hover:bg-green-500 transition-all " onclick="my_modal_7.showModal()">Learn more</button>
+                  <dialog id="my_modal_7" class="modal rounded-2xl bg-yellow-500/90">
+                    <div class="modal-box p-5">
+                      <h3 class="text-lg font-bold">Learn More <i class="fa-solid fa-brain fa-lg" style="color: rgb(11, 11, 11);"></i></h3>
+                      <p class="py-4">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consectetur, officia! Sed nihil ad saepe<br> iure voluptatibus veniam quia?</p>
+                      <div class="modal-action">
+                        <form method="dialog">
+                          <!-- if there is a button in form, it will close the modal -->
+                          <button class="btn ring-2 p-1 rounded-2xl transition-all hover:bg-cyan-500">Close</button>
+                        </form>
+                      </div>
+                    </div>
+                  </dialog>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card lg:card-side bg-base-100 shadow-sm rounded-2xl bg-gray-400 m-2">
+            <figure>
+              <img class="rounded-2xl w-full"
+                src="./assits/imgs/cars/CAR.png"
+                alt="Album" />
+            </figure>
+            <div class="card-body">
+              <h2 class="card-title mx-2 ">Lorem ipsum dolor sit amet.</h2>
+              <p class="mx-2">Click the button to listen on Spotiwhy app.</p>
+              <div class="card-actions justify-end">
+                <div class="flex justify-between ">
+                  <button class="btn btn-primary bg-yellow-500/90 p-1 my-3 rounded h-fit hover:bg-green-500 transition-all mx-1.5">Buy</button>
+                  <button class="btn text-black-600 my-3 rounded-2xl p-1 bg-yellow-500/90 mx-1.5 hover:bg-green-500 transition-all " onclick="my_modal_8.showModal()">Learn more</button>
+                  <dialog id="my_modal_8" class="modal rounded-2xl bg-yellow-500/90">
+                    <div class="modal-box p-5">
+                      <h3 class="text-lg font-bold">Learn More <i class="fa-solid fa-brain fa-lg" style="color: rgb(11, 11, 11);"></i></h3>
+                      <p class="py-4">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consectetur, officia! Sed nihil ad saepe<br> iure voluptatibus veniam quia?</p>
+                      <div class="modal-action">
+                        <form method="dialog">
+                          <!-- if there is a button in form, it will close the modal -->
+                          <button class="btn ring-2 p-1 rounded-2xl transition-all hover:bg-cyan-500">Close</button>
+                        </form>
+                      </div>
+                    </div>
+                  </dialog>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card lg:card-side bg-base-100 shadow-sm rounded-2xl bg-gray-400 m-2">
+            <figure>
+              <img class="rounded-2xl w-full"
+                src="./assits/imgs/cars/CAR.png"
+                alt="Album" />
+            </figure>
+            <div class="card-body">
+              <h2 class="card-title mx-2 ">Lorem ipsum dolor sit amet.</h2>
+              <p class="mx-2">Click the button to listen on Spotiwhy app.</p>
+              <div class="card-actions justify-end">
+                <div class="flex justify-between ">
+                  <button class="btn btn-primary bg-yellow-500/90 p-1 my-3 rounded h-fit hover:bg-green-500 transition-all mx-1.5">Buy</button>
+                  <button class="btn text-black-600 my-3 rounded-2xl p-1 bg-yellow-500/90 mx-1.5 hover:bg-green-500 transition-all " onclick="my_modal_9.showModal()">Learn more</button>
+                  <dialog id="my_modal_9" class="modal rounded-2xl bg-yellow-500/90">
+                    <div class="modal-box p-5">
+                      <h3 class="text-lg font-bold">Learn More <i class="fa-solid fa-brain fa-lg" style="color: rgb(11, 11, 11);"></i></h3>
+                      <p class="py-4">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consectetur, officia! Sed nihil ad saepe<br> iure voluptatibus veniam quia?</p>
+                      <div class="modal-action">
+                        <form method="dialog">
+                          <!-- if there is a button in form, it will close the modal -->
+                          <button class="btn ring-2 p-1 rounded-2xl transition-all hover:bg-cyan-500">Close</button>
+                        </form>
+                      </div>
+                    </div>
+                  </dialog>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Car Select -->
+    <section class="py-[20vh]">
+      <div class="header  bg-[url(./assits/imgs/cars/Audi2.png)] h-[50vh] bg-fixed bg-center">
+        <div class="bg-black/50 h-[50vh] inset-0">
+          <div class="m-auto container py-[100px]">
+            <h2 class="text-yellow-500/90 text-center relative text-[10px]"><pre>B U Y   N O W</pre></h2>
+            <h2 class="text-white text-center relative text-[30px] font-bold">Select Your Car</h2>
+            <div class="container w-4/5 m-auto mt-5 flex flex-col md:flex-row justify-center py-5">
+              <div class="bg-[#1b1b1b] text-yellow-500/90 p-8 rounded-bl-2xl rounded-tl-2xl">
+                <select class="select bg-[#1b1b1b] text-zinc-400 p-2">
+                  <option disabled selected>Car Type</option>
+                  <option>SUV</option>
+                  <option>Sedan</option>
+                  <option>Truck</option>
+                </select>
+              </div>
+              <div class="bg-[#1b1b1b] text-yellow-500/90 p-8">
+                <select class="select bg-[#1b1b1b] text-zinc-400 p-2">
+                  <option disabled selected>Pick a color</option>
+                  <option>Crimson</option>
+                  <option>Amber</option>
+                  <option>Velvet</option>
+                </select>
+              </div>
+              <div class="bg-[#1b1b1b] text-yellow-500/90 p-8">
+                <select class="select bg-[#1b1b1b] text-zinc-400 p-2">
+                  <option disabled selected>Pick a color</option>
+                  <option>Crimson</option>
+                  <option>Amber</option>
+                  <option>Velvet</option>
+                </select>
+              </div>
+              <div class="bg-[#1b1b1b] text-yellow-500/90 p-8">
+                <select class="select bg-[#1b1b1b] text-zinc-400 p-2">
+                  <option disabled selected>Pick a color</option>
+                  <option>Crimson</option>
+                  <option>Amber</option>
+                  <option>Velvet</option>
+                </select>
+              </div>
+              <div class="bg-[#1b1b1b] text-yellow-500/90 p-8 rounded-br-2xl rounded-tr-2xl">
+                <button class=" text-black rounded-2xl p-2 text-[12px] bg-yellow-500/90 w-[100px] font hover:bg-green-500 transition-all">Check it out</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+<!--Lern-->
+    <section class="p-2">
+      <div class="container mx-auto">
+        <div class="bg-yellow-500/90 my-14  grid grid-cols-1 place-items-center w-fit mx-auto  rounded-2xl">
+                    <span class="p-2 rounded-2xl ring-8">Learn</span>
+        </div>
+        <div class="py-12 grid grid-cols-1 lg:grid-cols-2 flex gap-5">
+          <div> 
+             <img class="rounded-2xl" src="./assits/imgs/cars/car1.jpg">
+          </div>
+       
+       <div class="my-auto">
+        
+          <div class="bg-amber-300 w-fit mx-auto h-fit  rounded-2xl ">
+             <i class="fa-solid px-2 py-4 fa-trophy fa-xl " style="color: rgb(255, 248, 248);"></i>
+          </div>
+         
+           <p class="text-yellow-400 py-4">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Veritatis dolorem aliquid sed, in consequatur voluptas quidem reprehenderit aut molestiae eum iure cumque ipsam nam neque culpa laborum saepe labore nostrum vel non. Excepturi similique quisquam, aliquam dolor beatae repellat doloribus quo sequi provident, fuga laudantium fugiat nobis deleniti incidunt modi?</p>
+           <div class="flex justify-between">
+                 <button class="bg-amber-300 rounded-2xl hover:bg-green-600 p-1 transition-all ring-2 animate-pulse">Learn More</button>\
+  <button class="btn bg-amber-300 rounded-2xl hover:bg-green-600 p-1 transition-all ring-2 animate-pulse" onclick="my_modal_10.showModal()">show assistant</button>
+  <dialog id="my_modal_10" class="modal rounded-2xl">
+    <div class="modal-box grid grid-cols-1 md:grid-cols-2 gap-0">
+      <div class="مشششكلههه">
+              <img class="w-64 h-fit rounded-xl object-cover" src="./assits/imgs/assistant/ass1.jpg">
+
+      </div>
+      <div class="p-2">
+        <h3 class="text-lg font-bold">Hello!</h3>
+  -      <div class="modal-action">
+          <fieldset class="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4">
+    <legend class="fieldset-legend"> if you need any help, i'm at your service.</legend>
+    <div class="join">
+      <input type="text" class="input join-item" placeholder="What's the problem ?" />
+      <button class="btn join-item bg-amber-400 rounded-2xl px-1 hover:bg-green-600 transition-all">save</button>
+    </div>
+  </fieldset>
+  <div class="flex gap-3 py-2 justify-between">
+    <a href="#"><i class="fa-brands animate-pulse  fa-facebook-f" style="color: rgb(0, 0, 0);"></i></a>
+     <a href="#"><i class="fa-brands animate-pulse fa-instagram" style="color: rgb(0, 0, 0);"></i></a>
+      <a href="#"><i class="fa-brands animate-pulse fa-twitter" style="color: rgb(0, 0, 0);"></i></a>
+       <a href="#"><i class="fa-brands animate-pulse fa-tiktok" style="color: rgb(0, 0, 0);"></i></a>
+  
+  
+  
+  </div>
+          <form method="dialog">
+          
+               <button class="btn my-3 rounded-2xl transition-all p-1 bg-amber-300 hover:bg-green-600">Close</button>
+            
+           
+          </form>
+        </div>
+        
+      </div>
+    </div>
+  </dialog>
+  
+        </div> 
+        
+         </div>
+        
+        </div>
+        
+           </div>
+      </div>
+    </section>
+
+    <!-- AI assistant -->
+    <section class="py-[70px] container w-4/5 m-auto">
+          <div>
+            <h2 class="text-yellow-500/90 text-[30px] font-bold">Confused? Can't Decide What Car to Buy?</h2>
+            <P class="text-yellow-500/90 text-[15px] font-bold">Just tell the AI assistant your car needs and it will recommend a suitable vehicle.</P>
+            <input id="carInput" type="text" autocomplete="off" placeholder="Describe your car needs..." class="border rounded-2xl p-2 border-yellow-500/90 w-[25%] mt-4">
+            <button onclick="askAI()" class="text-yellow-500/90 text-[15px] p-2 border border-yellow-500/90 rounded-2xl hover:bg-white transition-all font-bold">Generate</button>
+          </div>
+        <div id="result" class="mt-4 h-[500px] overflow-y-auto text-yellow-500/90 text-[15px]"></div>
+    </section>
+    <section>
+      <div class="container mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-3">
+          <div class="">
+            <div> 
+<i class="fa-brands fa-viber fa-xl" style="color: rgb(0, 0, 0);"></i>
+            </div>
+<div>
+<h1>Call us</h1>
+<span>+0293-99338-99383</span>
+</div>
+          </div>
+            <div class="grid grid-cols-2">
+            <div>
+<i class="fa-brands fa-viber fa-xl" style="color: rgb(0, 0, 0);"></i>
+            </div>
+<div>
+<h1>Call us</h1>
+<span>+0293-99338-99383</span>
+</div>
+          </div>
+            <div class="grid grid-cols-2">
+            <div>
+<i class="fa-brands fa-viber fa-xl" style="color: rgb(0, 0, 0);"></i>
+            </div>
+<div>
+<h1>Call us</h1>
+<span>+0293-99338-99383</span>
+</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+<script src="./wrap.js"></script>
+</body>
+</html>
