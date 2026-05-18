@@ -21,9 +21,9 @@
               <details class="dropdown">
   <summary class="btn">  <i class="fa-solid fa-bars fa-xl" style="color: #FFD43B;"></i></summary>
   <div class="menu dropdown-content bg-base-100 flex flex-col rounded-box z-1  shadow-sm">
-   <a href="index.html"
+   <a href="main.html"
                     class="text-[14px] p-2 rounded-[20px] hover:bg-white transition-all font-bold">Home</a>
-    <a href="about.html" class="text-[14px] p-2 rounded-[20px] hover:bg-white transition-all font-bold">About</a>
+    <a href="about.php" class="text-[14px] p-2 rounded-[20px] hover:bg-white transition-all font-bold">About</a>
        <a href="service.html"
                     class="text-[14px] p-2 rounded-[20px] hover:bg-white transition-all font-bold">Services</a>
         <a href="#" class="text-[14px] p-2 rounded-[20px] hover:bg-white transition-all font-bold">Cars</a>
@@ -33,16 +33,16 @@
 </details>
             </div>
             <div class="logo w-30">
-              <a href="http://127.0.0.1:5500/index.html"><img src="./assits/imgs/cars/logo.png" width="100"></a>
+              <a href="http://127.0.0.1:5500/main.html"><img src="./assits/imgs/cars/logo.png" width="100"></a>
             </div>
             <div class="nav hidden md:block">
               <ul class="flex gap-2.5">
                 <li>
-                  <a href="index.html"
+                  <a href="main.html"
                     class="text-[14px] p-2 rounded-[20px] hover:bg-white transition-all font-bold">Home</a>
                 </li>
                 <li>
-                  <a href="about.html" class="text-[14px] p-2 rounded-[20px] hover:bg-white transition-all font-bold">About</a>
+                  <a href="about.php" class="text-[14px] p-2 rounded-[20px] hover:bg-white transition-all font-bold">About</a>
                 </li>
                 <li>
                   <a href="service.html"
@@ -341,7 +341,7 @@
         <div class=" px-6 pb-6">
           <div class="-mt-16 flex flex-col items-center text-center sm:flex-row  sm:text-left">
             <img
-              src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=80"
+              src="./assits/imgs/assistant/ass1.png"
               alt="Volunteer Manager"
               class="h-28 w-28 rounded-3xl object-cover ring-4 ring-slate-950 md:h-32 md:w-32"
             />
@@ -352,13 +352,13 @@
                 Volunteer Team Lead
               </div>
 
-              <h2 class="mt-3 text-2xl font-bold text-white md:text-3xl">Sarah Bennett</h2>
+              <h2 class="mt-3 text-2xl font-bold text-white md:text-3xl">Samer Bennett</h2>
               <p class="mt-1 text-sm font-medium text-cyan-400">Community & Volunteer Coordinator</p>
             </div>
           </div>
 
           <p class="mt-6 text-sm leading-8 text-slate-300">
-            Sarah leads the volunteer team and helps new members become part of a positive,
+            Samer leads the volunteer team and helps new members become part of a positive,
             organized, and supportive work environment. Join the company’s volunteer program
             to contribute, gain experience, and grow with a motivated team.
           </p>
@@ -442,18 +442,19 @@
           </p>
         </div>
 
-        <form class="space-y-5">
+        <form class="space-y-5" action="volunteer.php" method="post">
           <div class="grid gap-5 md:grid-cols-2">
             <div>
               <label class="mb-2 block text-sm font-medium text-slate-200">Full Name</label>
               <div class="relative">
                 <span class="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-cyan-400">
-                  <i class="fa-solid fa-user"></i>
+                    <i class="fa-solid fa-user"></i>
                 </span>
                 <input
-                  type="text"
-                  placeholder="Enter your full name"
-                  class="w-full rounded-2xl border border-white/10 bg-slate-900/70 py-3 pl-11 pr-4 text-white placeholder:text-slate-500 outline-none transition focus:border-cyan-400"
+                        type="text"
+                        name="fullName"
+                        placeholder="Enter your full name"
+                        class="w-full rounded-2xl border border-white/10 bg-slate-900/70 py-3 pl-11 pr-4 text-white placeholder:text-slate-500 outline-none transition focus:border-cyan-400"
                 />
               </div>
             </div>
@@ -462,12 +463,13 @@
               <label class="mb-2 block text-sm font-medium text-slate-200">Email Address</label>
               <div class="relative">
                 <span class="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-violet-400">
-                  <i class="fa-solid fa-envelope"></i>
+                    <i class="fa-solid fa-envelope"></i>
                 </span>
                 <input
-                  type="email"
-                  placeholder="Enter your email"
-                  class="w-full rounded-2xl border border-white/10 bg-slate-900/70 py-3 pl-11 pr-4 text-white placeholder:text-slate-500 outline-none transition focus:border-cyan-400"
+                        type="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        class="w-full rounded-2xl border border-white/10 bg-slate-900/70 py-3 pl-11 pr-4 text-white placeholder:text-slate-500 outline-none transition focus:border-cyan-400"
                 />
               </div>
             </div>
@@ -478,12 +480,13 @@
               <label class="mb-2 block text-sm font-medium text-slate-200">Password</label>
               <div class="relative">
                 <span class="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-emerald-400">
-                  <i class="fa-solid fa-lock"></i>
+                    <i class="fa-solid fa-lock"></i>
                 </span>
                 <input
-                  type="password"
-                  placeholder="Create a password"
-                  class="w-full rounded-2xl border border-white/10 bg-slate-900/70 py-3 pl-11 pr-4 text-white placeholder:text-slate-500 outline-none transition focus:border-cyan-400"
+                        type="password"
+                        name="password"
+                        placeholder="Create a password"
+                        class="w-full rounded-2xl border border-white/10 bg-slate-900/70 py-3 pl-11 pr-4 text-white placeholder:text-slate-500 outline-none transition focus:border-cyan-400"
                 />
               </div>
             </div>
@@ -492,12 +495,13 @@
               <label class="mb-2 block text-sm font-medium text-slate-200">Confirm Password</label>
               <div class="relative">
                 <span class="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-amber-400">
-                  <i class="fa-solid fa-shield-halved"></i>
+                    <i class="fa-solid fa-shield-halved"></i>
                 </span>
                 <input
-                  type="password"
-                  placeholder="Confirm your password"
-                  class="w-full rounded-2xl border border-white/10 bg-slate-900/70 py-3 pl-11 pr-4 text-white placeholder:text-slate-500 outline-none transition focus:border-cyan-400"
+                        type="password"
+                        name="confirmPassword"
+                        placeholder="Confirm your password"
+                        class="w-full rounded-2xl border border-white/10 bg-slate-900/70 py-3 pl-11 pr-4 text-white placeholder:text-slate-500 outline-none transition focus:border-cyan-400"
                 />
               </div>
             </div>
@@ -506,13 +510,14 @@
           <div>
             <label class="mb-2 block text-sm font-medium text-slate-200">Why would you like to volunteer?</label>
             <div class="relative">
-              <span class="pointer-events-none absolute left-4 top-4 text-pink-400">
+            <span class="pointer-events-none absolute left-4 top-4 text-pink-400">
                 <i class="fa-solid fa-pen"></i>
-              </span>
+            </span>
               <textarea
-                rows="5"
-                placeholder="Write a short message about your interest in joining the volunteer team..."
-                class="w-full resize-none rounded-2xl border border-white/10 bg-slate-900/70 py-3 pl-11 pr-4 text-white placeholder:text-slate-500 outline-none transition focus:border-cyan-400"
+                      name="message"
+                      rows="5"
+                      placeholder="Write a short message about your interest..."
+                      class="w-full resize-none rounded-2xl border border-white/10 bg-slate-900/70 py-3 pl-11 pr-4 text-white placeholder:text-slate-500 outline-none transition focus:border-cyan-400"
               ></textarea>
             </div>
           </div>
@@ -542,7 +547,8 @@
             </button>
 
             <a
-              href="/volunteer-team"
+              href="https://www.google.com/maps?q=Times%20Square,%20New%20York"
+              target="_blank"
               class="inline-flex items-center justify-center gap-2 rounded-full border border-white/10 bg-white/10 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/15"
             >
               <i class="fa-solid fa-users-viewfinder"></i>
@@ -601,7 +607,7 @@
 
             <div class="mt-5">
               <a
-                href="/shop/ayham-motors-tshirt"
+                href="buy.html"
                 class="inline-flex items-center gap-2 rounded-full bg-cyan-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-cyan-400"
               >
                 Buy
@@ -649,7 +655,7 @@
 
             <div class="mt-5">
               <a
-                href="/shop/ayham-motors-cap"
+                      href="buy.html"
                 class="inline-flex items-center gap-2 rounded-full bg-violet-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-violet-400"
               >
                 Buy
@@ -697,7 +703,7 @@
 
             <div class="mt-5">
               <a
-                href="/shop/ayham-motors-hoodie"
+                      href="buy.html"
                 class="inline-flex items-center gap-2 rounded-full bg-emerald-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-emerald-400"
               >
                 Buy
@@ -745,7 +751,7 @@
 
             <div class="mt-5">
               <a
-                href="/shop/ayham-motors-jacket"
+                      href="buy.html"
                 class="inline-flex items-center gap-2 rounded-full bg-amber-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-amber-400"
               >
                 Buy
@@ -1049,6 +1055,6 @@
         </div>
       </div>
     </section>
-      <script src="slid.js"></script>
+     <script src="slid.js"></script>
   </body>
   </html>

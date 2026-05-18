@@ -22,9 +22,9 @@
               <details class="dropdown">
   <summary class="btn">  <i class="fa-solid fa-bars fa-xl" style="color: #FFD43B;"></i></summary>
   <div class="menu dropdown-content bg-base-100 flex flex-col rounded-box z-1  shadow-sm">
-   <a href="index.html"
+   <a href="main.html"
                     class="text-[14px] p-2 rounded-[20px] hover:bg-white transition-all font-bold">Home</a>
-    <a href="about.html" class="text-[14px] p-2 rounded-[20px] hover:bg-white transition-all font-bold">About</a>
+    <a href="about.php" class="text-[14px] p-2 rounded-[20px] hover:bg-white transition-all font-bold">About</a>
        <a href="service.html"
                     class="text-[14px] p-2 rounded-[20px] hover:bg-white transition-all font-bold">Services</a>
         <a href="#" class="text-[14px] p-2 rounded-[20px] hover:bg-white transition-all font-bold">Cars</a>
@@ -34,16 +34,16 @@
 </details>
             </div>
             <div class="logo w-30">
-              <a href="index.html"><img src="./assits/imgs/cars/logo.png" width="100"></a>
+              <a href="main.html"><img src="./assits/imgs/cars/logo.png" width="100"></a>
             </div>
             <div class="nav hidden md:block">
               <ul class="flex gap-2.5">
                 <li>
-                  <a href="index.html"
+                  <a href="main.html"
                     class="text-[14px] p-2 rounded-[20px] hover:bg-white transition-all font-bold">Home</a>
                 </li>
                 <li>
-                  <a href="about.html" class="text-[14px] p-2 rounded-[20px] hover:bg-white transition-all font-bold">About</a>
+                  <a href="about.php" class="text-[14px] p-2 rounded-[20px] hover:bg-white transition-all font-bold">About</a>
                 </li>
                 <li>
                   <a href="service.html"
@@ -319,18 +319,26 @@ consequatur accusamus.
                 <img class="rounded-3xl ring-4 m-auto w-64 md:h-fit" src="./assits/imgs/users/login.jpg">
             </div>
 <div class="flex flex-row max-lg:flex-col mx-auto container  gap-4">
-<form class="fieldset bg-base-200 bg-gray-500  rounded-2xl border-base-300 rounded-box w-xs  flex flex-col gap-5 px-1">
+<form action="Login.php" method="POST" class="fieldset bg-base-200 bg-gray-500  rounded-2xl border-base-300 rounded-box w-xs  flex flex-col gap-5 px-1">
   <fieldset class="fieldset flex flex-col p-1">
     <label class="label mx-auto ring-4 rounded my-2 p-0.5 bg-amber-600 text-white">Email</label>
-    <input type="email" class="input ring-2 rounded validator" placeholder="Email..." required />
+    <input type="email" name="email" class="input ring-2 rounded validator" placeholder="Email..." required />
     <p class="validator-hint hidden">Required</p>
   </fieldset>
 
-  <label class="fieldset flex flex-col p-1">
-    <span class="label mx-auto bg-amber-600  ring-4 rounded my-2 p-0.5 text-white">Password</span>
-    <input type="password" class="input ring-2 rounded validator" placeholder="Password..." required />
-    <span class="validator-hint hidden">Required</span>
-  </label>
+  <fieldset>
+      <label class="label mx-auto bg-amber-600 ring-4 rounded my-2 p-0.5 text-white">
+          Password
+      </label>
+      <input
+              type="password"
+              name="password"
+              class="input ring-2 rounded validator"
+              placeholder="Password..."
+              required
+      />
+      <span class="validator-hint hidden">Required</span>
+  </fieldset>
 
   <button class="btn btn-neutral mt-4 p-1 bg-yellow-500 rounded-2xl hover:bg-green-500 hover:text-black transition text-white duration-300" type="submit">Login</button>
   <button class="btn btn-ghost mt-1 p-1 my-2 bg-yellow-500 rounded-2xl hover:bg-green-500 hover:text-black text-white transition duration-300" type="reset">Reset</button>
@@ -405,37 +413,79 @@ min="2025-01-01" max="2025-12-31"
     </div>
 
     <!-- FORM -->
-    <div class="bg-amber-400 p-6 rounded-3xl">
+    <div class="bg-amber-400 p-6 rounded-3xl" >
       <h2 class="text-xl font-bold mb-4">Enter the card information</h2>
-      <form class="cardForm space-y-4">
+      <form class="cardForm space-y-4" id="cardForm1">
         <input type="text" placeholder="Name of the card owner" required pattern="[A-Za-z\s]+" title="يرجى إدخال الأحرف فقط" class="w-full border border-gray-300 rounded-xl p-2 focus:outline-none focus:ring-2 focus:ring-blue-500"/>
         <input type="text" placeholder="Card number" required pattern="\d{16}" maxlength="16" title="يرجى إدخال 16 رقم فقط" class="w-full border border-gray-300 rounded-xl p-2 focus:outline-none focus:ring-2 focus:ring-blue-500"/>
         <div class="grid grid-cols-2 gap-4">
           <input type="text" placeholder="MM/YY" required pattern="(0[1-9]|1[0-2])\/\d{2}" title="الشهر/السنة بالشكل MM/YY" class="border border-gray-300 rounded-xl p-2 focus:outline-none focus:ring-2 focus:ring-blue-500"/>
           <input type="text" placeholder="CVV" required pattern="\d{3,4}" maxlength="4" title="3 أو 4 أرقام فقط" class="border border-gray-300 rounded-xl p-2 focus:outline-none focus:ring-2 focus:ring-blue-500"/>
         </div>
-        <button class="w-full bg-blue-600 text-white font-bold py-2 rounded-xl hover:bg-green-600 transition-colors">
+          <div id="cardMessage" class="hidden"></div>
+        <button type="submit" class="w-full bg-blue-600 text-white font-bold py-2 rounded-xl hover:bg-green-600 transition-colors">
          Send data
         </button>
       </form>
     </div>
 
   </div>
-
+    <script>
+            document.getElementById('cardForm1').addEventListener('submit', function(e) {
+                e.preventDefault();
+                const inputs = this.querySelectorAll('input');
+                const name = inputs[0].value;
+                const cardNumber = inputs[1].value;
+                const expiry = inputs[2].value;
+                const cvv = inputs[3].value;
+                const messageDiv = document.getElementById('cardMessage');
+                fetch('saveCard.php', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        name: name,
+                        cardNumber: cardNumber,
+                        expiry: expiry,
+                        cvv: cvv
+                    })
+                })
+                    .then(response => {
+                        console.log('Response status:', response.status);
+                        return response.json();
+                    })
+                    .then(data => {
+                        console.log('Response data:', data);
+                        if (data.success) {
+                            messageDiv.className = 'bg-green-100 border border-green-400 text-green-700 rounded-xl p-3 text-center';
+                            messageDiv.textContent = '✓ Payment details submitted successfully!';
+                        } else {
+                            messageDiv.className = 'bg-red-100 border border-red-400 text-red-700 rounded-xl p-3 text-center';
+                            messageDiv.textContent = '✗ Error: ' + data.message;
+                        }
+                        messageDiv.classList.remove('hidden');
+                    })
+                    .catch(error => {
+                        console.log('Fetch error:', error);
+                        messageDiv.className = 'bg-red-100 border border-red-400 text-red-700 rounded-xl p-3 text-center';
+                        messageDiv.textContent = '✗ Something went wrong. Please try again.';
+                        messageDiv.classList.remove('hidden');
+                    });
+            });
+    </script>
   <!-- Row 2: MASTER France -->
   <div class="grid md:grid-cols-2 gap-12 items-center">
 
     <!-- FORM -->
     <div class="bg-amber-400 p-6 rounded-3xl">
       <h2 class="text-xl font-bold mb-4">Enter the card information</h2>
-      <form class="cardForm space-y-4">
+      <form class="cardForm space-y-4" id="cardForm2">
         <input type="text" placeholder="Name of the card owner" required pattern="[A-Za-z\s]+" title="يرجى إدخال الأحرف فقط" class="w-full border border-gray-300 rounded-xl p-2 focus:outline-none focus:ring-2 focus:ring-blue-500"/>
         <input type="text" placeholder="Card number" required pattern="\d{16}" maxlength="16" title="يرجى إدخال 16 رقم فقط" class="w-full border border-gray-300 rounded-xl p-2 focus:outline-none focus:ring-2 focus:ring-blue-500"/>
         <div class="grid grid-cols-2 gap-4">
           <input type="text" placeholder="MM/YY" required pattern="(0[1-9]|1[0-2])\/\d{2}" title="الشهر/السنة بالشكل MM/YY" class="border border-gray-300 rounded-xl p-2 focus:outline-none focus:ring-2 focus:ring-blue-500"/>
           <input type="text" placeholder="CVV" required pattern="\d{3,4}" maxlength="4" title="3 أو 4 أرقام فقط" class="border border-gray-300 rounded-xl p-2 focus:outline-none focus:ring-2 focus:ring-blue-500"/>
         </div>
-        <button class="w-full bg-blue-600 text-white font-bold py-2 rounded-xl hover:bg-green-600 transition-colors">
+        <button type="submit" class="w-full bg-blue-600 text-white font-bold py-2 rounded-xl hover:bg-green-600 transition-colors">
          Send data
         </button>
       </form>
@@ -465,9 +515,49 @@ min="2025-01-01" max="2025-12-31"
         </div>
       </div>
     </div>
-
   </div>
-
+        <script>
+            document.getElementById('cardForm2').addEventListener('submit', function(e) {
+                e.preventDefault();
+                const inputs = this.querySelectorAll('input');
+                const name = inputs[0].value;
+                const cardNumber = inputs[1].value;
+                const expiry = inputs[2].value;
+                const cvv = inputs[3].value;
+                const messageDiv = document.getElementById('cardMessage');
+                fetch('saveCard.php', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        name: name,
+                        cardNumber: cardNumber,
+                        expiry: expiry,
+                        cvv: cvv
+                    })
+                })
+                    .then(response => {
+                        console.log('Response status:', response.status);
+                        return response.json();
+                    })
+                    .then(data => {
+                        console.log('Response data:', data);
+                        if (data.success) {
+                            messageDiv.className = 'bg-green-100 border border-green-400 text-green-700 rounded-xl p-3 text-center';
+                            messageDiv.textContent = '✓ Payment details submitted successfully!';
+                        } else {
+                            messageDiv.className = 'bg-red-100 border border-red-400 text-red-700 rounded-xl p-3 text-center';
+                            messageDiv.textContent = '✗ Error: ' + data.message;
+                        }
+                        messageDiv.classList.remove('hidden');
+                    })
+                    .catch(error => {
+                        console.log('Fetch error:', error);
+                        messageDiv.className = 'bg-red-100 border border-red-400 text-red-700 rounded-xl p-3 text-center';
+                        messageDiv.textContent = '✗ Something went wrong. Please try again.';
+                        messageDiv.classList.remove('hidden');
+                    });
+            });
+        </script>
   <!-- Row 3: VISA Russia -->
   <div class="grid md:grid-cols-2 gap-12 items-center">
 
@@ -499,29 +589,64 @@ min="2025-01-01" max="2025-12-31"
     <!-- FORM -->
      <div class="bg-amber-400 p-6 rounded-3xl">
       <h2 class="text-xl font-bold mb-4">Enter the card information</h2>
-      <form class="cardForm space-y-4">
+      <form class="cardForm space-y-4" id="cardForm3">
         <input type="text" placeholder="Name of the card owner" required pattern="[A-Za-z]+" title="يرجى إدخال الأحرف فقط" class="w-full border border-gray-300 rounded-xl p-2 focus:outline-none focus:ring-2 focus:ring-blue-500"/>
         <input type="text" placeholder="Card number" required pattern="\d{16}" maxlength="16" title="يرجى إدخال 16 رقم فقط" class="w-full border border-gray-300 rounded-xl p-2 focus:outline-none focus:ring-2 focus:ring-blue-500"/>
         <div class="grid grid-cols-2 gap-4">
           <input type="text" placeholder="MM/YY" required pattern="(0[1-9]|1[0-2])\/\d{2}" title="الشهر/السنة بالشكل MM/YY" class="border border-gray-300 rounded-xl p-2 focus:outline-none focus:ring-2 focus:ring-blue-500"/>
           <input type="text" placeholder="CVV" required pattern="\d{3,4}" maxlength="4" title="3 أو 4 أرقام فقط" class="border border-gray-300 rounded-xl p-2 focus:outline-none focus:ring-2 focus:ring-blue-500"/>
         </div>
-        <button class="w-full bg-blue-600 text-white font-bold py-2 rounded-xl hover:bg-green-600 transition-colors">
+        <button type="submit" class="w-full bg-blue-600 text-white font-bold py-2 rounded-xl hover:bg-green-600 transition-colors">
          Send data
         </button>
       </form>
     </div>
-
   </div>
-
 </div>
-
-
-
-
 </div>
- 
   </div>
+    <script>
+        document.getElementById('cardForm3').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const inputs = this.querySelectorAll('input');
+            const name = inputs[0].value;
+            const cardNumber = inputs[1].value;
+            const expiry = inputs[2].value;
+            const cvv = inputs[3].value;
+            const messageDiv = document.getElementById('cardMessage');
+            fetch('saveCard.php', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    name: name,
+                    cardNumber: cardNumber,
+                    expiry: expiry,
+                    cvv: cvv
+                })
+            })
+                .then(response => {
+                    console.log('Response status:', response.status);
+                    return response.json();
+                })
+                .then(data => {
+                    console.log('Response data:', data);
+                    if (data.success) {
+                        messageDiv.className = 'bg-green-100 border border-green-400 text-green-700 rounded-xl p-3 text-center';
+                        messageDiv.textContent = '✓ Payment details submitted successfully!';
+                    } else {
+                        messageDiv.className = 'bg-red-100 border border-red-400 text-red-700 rounded-xl p-3 text-center';
+                        messageDiv.textContent = '✗ Error: ' + data.message;
+                    }
+                    messageDiv.classList.remove('hidden');
+                })
+                .catch(error => {
+                    console.log('Fetch error:', error);
+                    messageDiv.className = 'bg-red-100 border border-red-400 text-red-700 rounded-xl p-3 text-center';
+                    messageDiv.textContent = '✗ Something went wrong. Please try again.';
+                    messageDiv.classList.remove('hidden');
+                });
+        });
+    </script>
 </section>
 <!--befor footer-->
  <section class="py-2">

@@ -1,6 +1,6 @@
 document.querySelectorAll(".cardForm").forEach(form => {
   form.addEventListener("submit", e => {
-    e.preventDefault();   
+    e.preventDefault();
     const inputs = Array.from(form.querySelectorAll("input"));
     const allFilled = inputs.every(input => input.value.trim() !== "");
     const valid = inputs.every(input => input.checkValidity());
@@ -23,7 +23,6 @@ document.querySelectorAll(".cardForm").forEach(form => {
     prompt("The data has been entered successfully", `اسم: ${name}\nرقم البطاقة: ${card}\nتاريخ الانتهاء: ${exp}\nCVV: ${cvv}`);
   });
 });
-//22222222
 const section = document.querySelector("#counter-section");
 const counters = document.querySelectorAll(".counter");
 let started = false;
